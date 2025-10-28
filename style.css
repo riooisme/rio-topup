@@ -1,0 +1,25 @@
+/* CSS ringkas versi McLaren Edition by Rio */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#111;color:#fff}
+.navbar{display:flex;justify-content:space-between;align-items:center;padding:20px 40px;background:#000;position:sticky;top:0}
+.navbar .logo{color:#FF8700;font-weight:600}
+.navbar nav a{margin-left:25px;color:white;text-decoration:none}
+.navbar nav a:hover{color:#FF8700}
+.login-btn{border:1px solid #FF8700;padding:6px 12px;border-radius:8px}
+.hero{background:url('assets/f1-bg.jpg') center/cover;height:80vh;display:flex;align-items:center;justify-content:center;text-align:center}
+.hero-content h1{color:#FF8700;font-size:2.4rem}
+.btn-primary{background:#FF8700;color:white;padding:10px 25px;border-radius:8px;text-decoration:none}
+.games{padding:60px 40px;background:#1a1a1a;text-align:center}
+.game-list{display:flex;justify-content:center;flex-wrap:wrap;gap:30px}
+.game-card{background:#222;padding:20px;border-radius:10px;width:200px;transition:.3s}
+.game-card:hover{transform:translateY(-5px);box-shadow:0 0 15px #FF8700}
+.topup-form{background:#111;padding:60px 40px;text-align:center}
+.topup-form form{max-width:400px;margin:auto;text-align:left;background:#222;padding:30px;border-radius:10px}
+.topup-form label{display:block;margin-top:10px}
+.topup-form input,.topup-form select{width:100%;padding:10px;background:#333;border:none;border-radius:6px;color:#fff}
+.topup-form button{width:100%;margin-top:20px;background:#FF8700;border:none;padding:10px;border-radius:6px;color:#fff;font-weight:600;cursor:pointer}
+.result-box{margin-top:20px;background:#000;border-left:4px solid #FF8700;padding:15px;display:none}
+.login-page{display:flex;align-items:center;justify-content:center;height:100vh;background:url('assets/f1-bg.jpg') center/cover}
+.login-container{background:rgba(0,0,0,0.75);padding:40px;border-radius:12px;box-shadow:0 0 20px #FF8700;text-align:center}
+.login-container h2{color:#FF8700;margin-bottom:20px}

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rio F1 TopUp Store - McLaren Edition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🏎️ Rio F1 TopUp Store</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#games">Games</a>
+      <a href="#topup">Top Up</a>
+      <a href="#howto">Cara</a>
+      <a href="login.html" class="login-btn">Login</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Rasakan Kecepatan dalam Setiap Transaksi ⚡</h1>
+      <p>Top up instan, aman, dan cepat — layaknya mobil F1 di lintasan.</p>
+      <a href="#topup" class="btn-primary">Mulai Top Up</a>
+    </div>
+  </section>
+
+  <section class="games" id="games">
+    <h2>Game Populer</h2>
+    <div class="game-list">
+      <div class="game-card">
+        <img src="assets/game-icons/mlbb.png" alt="Mobile Legends">
+        <h3>Mobile Legends</h3>
+        <button onclick="selectGame('Mobile Legends')">Pilih</button>
+      </div>
+      <div class="game-card">
+        <img src="assets/game-icons/ff.png" alt="Free Fire">
+        <h3>Free Fire</h3>
+        <button onclick="selectGame('Free Fire')">Pilih</button>
+      </div>
+      <div class="game-card">
+        <img src="assets/game-icons/pubg.png" alt="PUBG Mobile">
+        <h3>PUBG Mobile</h3>
+        <button onclick="selectGame('PUBG Mobile')">Pilih</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="topup-form" id="topup">
+    <h2>Formulir Top Up</h2>
+    <form id="formTopup">
+      <label for="game">Game</label>
+      <input type="text" id="game" name="game" placeholder="Pilih game dari atas" readonly required>
+      <label for="userId">ID Pengguna</label>
+      <input type="text" id="userId" name="userId" placeholder="Masukkan ID pengguna" required>
+      <label for="server">Server</label>
+      <input type="text" id="server" name="server" placeholder="Masukkan server (jika ada)" required>
+      <label for="nominal">Nominal Top Up</label>
+      <select id="nominal" name="nominal" required>
+        <option value="">Pilih nominal</option>
+        <option value="10 Diamonds">10 Diamonds</option>
+        <option value="50 Diamonds">50 Diamonds</option>
+        <option value="100 Diamonds">100 Diamonds</option>
+        <option value="500 Diamonds">500 Diamonds</option>
+      </select>
+      <label for="payment">Metode Pembayaran</label>
+      <select id="payment" name="payment" required>
+        <option value="">Pilih metode</option>
+        <option value="Dana">Dana</option>
+        <option value="OVO">OVO</option>
+        <option value="GoPay">GoPay</option>
+        <option value="Bank Transfer">Bank Transfer</option>
+      </select>
+      <button type="submit">Proses Sekarang</button>
+    </form>
+    <div id="result" class="result-box"></div>
+  </section>
+
+  <section class="howto" id="howto">
+    <h2>Cara Top Up</h2>
+    <ol>
+      <li>Pilih game favoritmu</li>
+      <li>Isi ID, server, dan nominal</li>
+      <li>Pilih metode pembayaran</li>
+      <li>Konfirmasi & transaksi selesai dalam hitungan detik!</li>
+    </ol>
+  </section>
+
+  <footer>
+    <p>© 2025 Rio F1 TopUp Store — McLaren Edition | Powered by Speed & Passion</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
